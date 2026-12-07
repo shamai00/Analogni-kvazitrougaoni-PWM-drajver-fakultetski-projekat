@@ -1,0 +1,21 @@
+# LTspice - rezultati simulacije (generišu se ponovo iz .asc fajla)
+*.raw
+*.op.raw
+*.log
+*.net
+*.fra
+*.plt.bak
+*.bak
+*.backup
+
+# Altium - privremeni fajlovi
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+
+# Operativni sistem i editori
+.DS_Store
+Thumbs.db
+*~
+*.swp
